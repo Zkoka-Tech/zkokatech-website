@@ -5,9 +5,7 @@ import { adsmeroLegalDate, pendingFact } from "../adsmero-legal-date";
 export const metadata: Metadata = {
   title: { absolute: "Adsmero Privacy Policy | ZKOKATECH" },
   description:
-    "How Adsmero, a Google Ads reporting workspace by ZKOKATECH LLC, accesses,
-    uses, stores, shares and deletes data, including data received from Google
-    APIs.",
+    "How Adsmero, a Google Ads reporting workspace by ZKOKATECH LLC, accesses, uses, stores, shares and deletes data, including data received from Google APIs.",
   alternates: { canonical: "https://zkokatech.com/adsmero-privacy" },
 };
 
