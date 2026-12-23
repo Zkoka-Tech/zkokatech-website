@@ -27,7 +27,7 @@ const FEATURES = [
     number: "03",
     title: "Import campaign metrics",
     description:
-      "Daily impressions, clicks, cost and conversions for each campaign. Importing the same days again replaces them, so nothing is counted twice.",
+      "Daily impressions, clicks, cost and conversions for each campaign. Imports are started by hand, or run daily for accounts where a workspace owner has switched them on and ZKOKATECH has authorized the workspace. Importing the same days again replaces them, so nothing is counted twice.",
   },
   {
     number: "04",
@@ -45,7 +45,7 @@ const FEATURES = [
     number: "06",
     title: "Work as a team",
     description:
-      "Workspaces with owners and members. A workspace's connections, accounts and reports are visible only to its members.",
+      "Workspaces with owners, editors and viewers. A workspace's connections, accounts and reports are visible only to its members.",
   },
 ];
 

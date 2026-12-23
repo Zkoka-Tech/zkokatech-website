@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import LegalDocument from "@/components/LegalDocument";
-import { adsmeroLegalDate } from "../adsmero-legal-date";
+import { adsmeroLegalDate, pendingFact } from "../adsmero-legal-date";
 
 export const metadata: Metadata = {
   title: { absolute: "Adsmero Privacy Policy | ZKOKATECH" },
   description:
-    "How Adsmero, a Google Ads reporting workspace by ZKOKATECH LLC, accesses, uses, stores, shares and deletes data, including data received from Google APIs.",
+    "How Adsmero, a Google Ads reporting workspace by ZKOKATECH LLC, accesses,
+    uses, stores, shares and deletes data, including data received from Google
+    APIs.",
   alternates: { canonical: "https://zkokatech.com/adsmero-privacy" },
 };
 
@@ -57,16 +59,18 @@ export default function AdsmeroPrivacyPage() {
           also sign in with a one-time link sent to your email address.
         </li>
         <li>
-          The workspaces you belong to, your role in each (owner or member) and
+          The workspaces you belong to, your role in each (owner, editor or
+          viewer) and
           whether your account is active.
         </li>
       </ul>
 
       <h3>Data we receive from Google Ads</h3>
       <p>
-        Adsmero currently connects to Google Ads only. Support for other
-        advertising platforms, such as Microsoft Advertising, is not enabled;
-        we will update this policy before enabling it. When a workspace owner
+        Google Ads is the only advertising platform Adsmero offers to
+        customers. Microsoft Advertising is not offered: ZKOKATECH has connected
+        only its own Microsoft Advertising account, for internal testing, and we
+        will update this policy before offering it. When a workspace owner
         connects Google Ads, Google asks them to grant Adsmero these
         permissions:
       </p>
@@ -90,7 +94,8 @@ export default function AdsmeroPrivacyPage() {
           manager (MCC) relationship;
         </li>
         <li>
-          for accounts that you include in Adsmero: campaign IDs, names and
+          for accounts that a workspace owner includes in Adsmero: campaign IDs,
+          names and
           statuses, and daily impressions, clicks, cost, conversions and all
           conversions per campaign.
         </li>
@@ -105,17 +110,17 @@ export default function AdsmeroPrivacyPage() {
       </p>
       <p>
         Google also issues access and refresh tokens so that Adsmero can import
-        data when someone in the workspace requests it. Imports are currently
-        manual: each one is started by a workspace member. Automatic daily
-        imports are currently disabled; if we make them available, they will
-        run only for accounts where a workspace owner has switched them on. We
+        data. A workspace owner or editor can start an import at any time.
+        Automatic daily imports run only for accounts where a workspace owner
+        has switched them on and ZKOKATECH has authorized the workspace. We
         store these tokens encrypted, as described in section 6.
       </p>
 
       <h3>Google Sheets export (optional)</h3>
       <p>
-        Each user can connect their own Google account to export reports to
-        Google Sheets. This connection is separate from the Google Ads
+        Workspace owners and editors can export reports to Google Sheets with
+        their own Google account. This connection is separate from the Google
+        Ads
         connection, belongs to that user only, and is not used by other members
         of a workspace. When you connect it, Google asks you to grant:
       </p>
@@ -152,12 +157,14 @@ export default function AdsmeroPrivacyPage() {
       <ul>
         <li>
           The history of data imports: which accounts and dates were imported,
-          who requested them, how many rows were imported and any error
+          who requested them or whether they ran automatically, how many rows
+          were imported and any error
           messages.
         </li>
         <li>
           A log of actions in each workspace (for example creating a workspace,
-          adding or removing members, connecting or disconnecting Google Ads,
+          adding or removing members, changing roles, connecting or
+          disconnecting Google Ads,
           including or excluding accounts, requesting imports, switching
           automatic imports on or off, and exporting reports to Google Sheets),
           with who did it and when. An export entry also records its date range
@@ -200,8 +207,9 @@ export default function AdsmeroPrivacyPage() {
       <ul>
         <li>to sign you in and keep each workspace private to its members;</li>
         <li>
-          to import, store and show the advertising reports your workspace asks
-          for, and to let you export them as CSV files;
+          to import, store and show the advertising reports of your workspace,
+          including automatic daily imports where they are switched on, and to
+          let you export them as CSV files;
         </li>
         <li>
           to create a Google Sheets spreadsheet in your Google Drive when you ask
@@ -256,16 +264,21 @@ export default function AdsmeroPrivacyPage() {
           machine-learning model;
         </li>
         <li>
+          we do not put customers&rsquo; Google user data into external
+          artificial-intelligence tools;
+        </li>
+        <li>
           with Google Drive access, Adsmero only creates spreadsheets and writes
           your reports into them; it does not receive the content of your Google
           Drive;
         </li>
         <li>
           Google Ads reporting data is shown only to the members of the
-          workspace it belongs to, as part of Adsmero&rsquo;s reports. Members
-          are people a workspace owner has invited; this can include ZKOKATECH
-          staff when a business has invited them to its workspace to work on
-          its advertising, and they then see what any member sees;
+          workspace it belongs to, as part of Adsmero&rsquo;s reports. ZKOKATECH
+          adds members at the request of the business the
+          workspace belongs to; this can include ZKOKATECH staff when that
+          business has asked for them to work on its advertising, and they then
+          see what any member with their role sees;
         </li>
         <li>
           apart from that, people at ZKOKATECH do not read Google user data
@@ -294,14 +307,19 @@ export default function AdsmeroPrivacyPage() {
           be processed in the United States and other countries.
         </li>
         <li>
+          <strong>Our mailbox provider</strong>, when you email{" "}
+          <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>:{" "}
+          {pendingFact("G5", "name of the mailbox provider")}.
+        </li>
+        <li>
           <strong>Google</strong>, as the source of Google Ads data, for
           authorization, and as the provider of Google Sheets and Google Drive
           when you export.
         </li>
         <li>
-          <strong>Your Google Drive, when you export.</strong> Any member of a
-          workspace can export reports they can see in Adsmero to their own
-          Google Drive. An export sends that report to Google, which stores it
+          <strong>Your Google Drive, when you export.</strong> Owners and
+          editors of a workspace can export its reports to their own Google
+          Drive. An export sends that report to Google, which stores it
           as a spreadsheet under the exporting person&rsquo;s Google account.
           Who can then see that spreadsheet depends on its sharing settings in
           Google Drive, which that person controls; Adsmero does not share it.
@@ -343,8 +361,9 @@ export default function AdsmeroPrivacyPage() {
           content is written as plain values, never as formulas.
         </li>
         <li>
-          Backups of the Adsmero database that we make ourselves are encrypted,
-          kept on access-restricted storage and not used for normal processing.
+          Backups of the Adsmero database that we make ourselves are encrypted and
+          not used for normal processing. They are kept{" "}
+          {pendingFact("G6", "where the backups and their second copy are kept")}.
         </li>
       </ul>
       <p>
@@ -411,7 +430,8 @@ export default function AdsmeroPrivacyPage() {
           <strong>Spreadsheets you exported</strong> are stored in your Google
           Drive and stay there until you delete them in Google Drive. If an export
           is interrupted, an empty spreadsheet whose name ends in
-          &ldquo;(exporting&hellip;)&rdquo; may remain in your Drive; Adsmero tells
+          &ldquo;(exporting&hellip;)&rdquo; may remain in your Drive; Adsmero
+          tells
           you when this may have happened, and you can delete it. Adsmero keeps
           your Google Sheets connection until you disconnect it, and its record
           of each export while your Adsmero account and that workspace exist.
@@ -431,8 +451,8 @@ export default function AdsmeroPrivacyPage() {
           Sheets access for that Google account together.
         </li>
         <li>
-          <strong>Workspace owners can remove members</strong>, which ends their
-          access to that workspace.
+          <strong>Workspace owners can remove editors and viewers</strong>, which
+          ends their access to that workspace. To remove an owner, contact us.
         </li>
       </ul>
 
