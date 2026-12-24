@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import LegalDocument from "@/components/LegalDocument";
-import { adsmeroLegalDate, pendingFact } from "../adsmero-legal-date";
+import { adsmeroLegalDate } from "../adsmero-legal-date";
 
 export const metadata: Metadata = {
   title: { absolute: "Adsmero Privacy Policy | ZKOKATECH" },
@@ -305,9 +305,16 @@ export default function AdsmeroPrivacyPage() {
           be processed in the United States and other countries.
         </li>
         <li>
-          <strong>Our mailbox provider</strong>, when you email{" "}
-          <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>:{" "}
-          {pendingFact("G5", "name of the mailbox provider")}.
+          <strong>Resend</strong>, once we send sign-in and invitation emails
+          from our own domain: Resend will then deliver those emails and
+          process the recipient&rsquo;s email address and the content of the
+          email. Until then, Supabase sends them.
+        </li>
+        <li>
+          <strong>Our mailbox</strong>, when you email{" "}
+          <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>:
+          Cloudflare forwards the message to a Gmail mailbox provided by
+          Google.
         </li>
         <li>
           <strong>Google</strong>, as the source of Google Ads data, for
@@ -360,8 +367,8 @@ export default function AdsmeroPrivacyPage() {
         </li>
         <li>
           Backups of the Adsmero database that we make ourselves are encrypted and
-          not used for normal processing. They are kept{" "}
-          {pendingFact("G6", "where the backups and their second copy are kept")}.
+          not used for normal processing. They are kept on devices controlled by
+          ZKOKATECH, not with a cloud storage provider.
         </li>
       </ul>
       <p>

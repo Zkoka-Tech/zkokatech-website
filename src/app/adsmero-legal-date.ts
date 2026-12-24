@@ -19,15 +19,3 @@ if (!DATE_FORMAT.test(ADSMERO_LEGAL_EFFECTIVE_DATE) && process.env.NODE_ENV === 
 export const adsmeroLegalDate = DATE_FORMAT.test(ADSMERO_LEGAL_EFFECTIVE_DATE)
   ? ADSMERO_LEGAL_EFFECTIVE_DATE
   : "[effective date: set on publication]";
-
-/**
- * A factual statement the owner has not confirmed yet (questions G5 and G6 of 23 December 2026).
- * A production build fails while one is left, so an unconfirmed statement can never be published.
- * Replace the call with the confirmed text.
- */
-export function pendingFact(question: string, what: string): string {
-  if (process.env.NODE_ENV === "production") {
-    throw new Error(`Adsmero legal pages: ${question} is not confirmed yet (${what}).`);
-  }
-  return `[pending ${question}: ${what}]`;
-}

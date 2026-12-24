@@ -43,8 +43,9 @@ export default function AdsmeroTermsPage() {
 
       <h2>2. Workspaces and roles</h2>
       <p>
-        Data in Adsmero belongs to a workspace. ZKOKATECH creates workspaces and adds members at the request of the
-        organization the workspace belongs to. Workspace owners manage
+        Data in Adsmero belongs to a workspace. ZKOKATECH creates workspaces and
+        adds members at the request of the organization the workspace belongs
+        to. Workspace owners manage
         advertising connections, choose which accounts are included, and can
         remove editors and viewers or switch them between those two roles.
         Owners and editors can start imports and export reports. Every member
@@ -80,8 +81,9 @@ export default function AdsmeroTermsPage() {
       <h2>4. Exporting to Google Sheets</h2>
       <ul>
         <li>
-          Workspace owners and editors can connect their own Google account to export reports to Google Sheets. Only export reports that you are allowed to store in that
-          Google account.
+          Workspace owners and editors can connect their own Google account to
+          export reports to Google Sheets. Only export reports that you are
+          allowed to store in that Google account.
         </li>
         <li>
           Each export creates a new spreadsheet in your Google Drive. You
