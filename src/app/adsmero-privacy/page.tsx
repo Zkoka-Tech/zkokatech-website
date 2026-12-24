@@ -54,7 +54,7 @@ export default function AdsmeroPrivacyPage() {
         <li>
           Your password, which is handled by our authentication provider
           (Supabase Auth). Adsmero&rsquo;s own code does not store it. You can
-          also sign in with a one-time link sent to your email address.
+          also sign in with a one-time code or link sent to your email address.
         </li>
         <li>
           The workspaces you belong to, your role in each (owner, editor or
