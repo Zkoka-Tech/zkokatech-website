@@ -213,7 +213,9 @@ export default function AdsmeroPrivacyPage() {
           to create a Google Sheets spreadsheet in your Google Drive when you ask
           for one;
         </li>
-        <li>to send sign-in emails you request;</li>
+        <li>
+          to send sign-in and invitation emails, as described in section 5;
+        </li>
         <li>
           to keep Adsmero secure, prevent misuse, and investigate errors.
         </li>
@@ -253,17 +255,22 @@ export default function AdsmeroPrivacyPage() {
           features you use;
         </li>
         <li>
-          we do not sell it, and we do not use or transfer it for advertising,
-          for credit or lending decisions, or to data brokers;
+          we do not sell it. We do not use or transfer it for advertising
+          (including retargeting and personalized or interest-based ads) or for
+          credit or lending decisions, and we do not transfer it to advertising
+          platforms, data brokers or information resellers;
         </li>
         <li>
           we do not use Google user data, including data from Google Workspace
-          APIs, to develop, train or improve any artificial intelligence or
-          machine-learning model;
+          APIs, to develop, improve or train any artificial-intelligence or
+          machine-learning model, including generalized or non-personalized
+          models;
         </li>
         <li>
-          we do not put customers&rsquo; Google user data into external
-          artificial-intelligence tools;
+          we do not send customers&rsquo; Google user data to external
+          artificial-intelligence services. This includes screenshots, logs and
+          any other customer information shared with us or handled while we
+          develop, test or support Adsmero;
         </li>
         <li>
           with Google Drive access, Adsmero only creates spreadsheets and writes
@@ -280,13 +287,23 @@ export default function AdsmeroPrivacyPage() {
         </li>
         <li>
           apart from that, people at ZKOKATECH do not read Google user data
-          unless you have asked us to (for example to help with a problem), it
-          is needed for security (such as investigating abuse), or the law
-          requires it.
+          unless you have agreed that we may look at specific data (for example
+          to help with a problem), it is needed for security (such as
+          investigating abuse), or the law requires it.
         </li>
       </ul>
+      <p>
+        These rules apply to everyone who works on Adsmero for ZKOKATECH,
+        including employees and contractors.
+      </p>
 
       <h2>5. How information is shared</h2>
+      <p>
+        We share Google user data only in the ways listed here, and only as far
+        as the Limited Use requirements in section 4 allow: to provide the
+        Adsmero features you use, for security, to comply with the law, or in a
+        business transfer to which you have explicitly consented.
+      </p>
       <ul>
         <li>
           <strong>Within your workspace.</strong> Members of a workspace can see
@@ -297,18 +314,22 @@ export default function AdsmeroPrivacyPage() {
         </li>
         <li>
           <strong>Service providers</strong> that run Adsmero for us, under their
-          own terms: <strong>Supabase</strong> (database, sign-in and sign-in
-          emails; Adsmero&rsquo;s database is hosted in the European Union, AWS
-          region eu-west-1, Ireland) and <strong>Cloudflare</strong> (hosting,
-          network delivery and Cloudflare Access sign-in protection).
+          own terms: <strong>Supabase</strong> (database and sign-in;
+          Adsmero&rsquo;s database is hosted in the European Union, AWS region
+          eu-west-1, Ireland) and{" "}
+          <strong>Cloudflare</strong> (hosting, network delivery and Cloudflare
+          Access sign-in protection, including its one-time code emails).
           Cloudflare handles requests in its global network, so information may
           be processed in the United States and other countries.
         </li>
         <li>
-          <strong>Resend</strong>, once we send sign-in and invitation emails
-          from our own domain: Resend will then deliver those emails and
-          process the recipient&rsquo;s email address and the content of the
-          email. Until then, Supabase sends them.
+          <strong>Emails sent by Adsmero.</strong> Today, Supabase sends our
+          sign-in and invitation emails and processes the recipient&rsquo;s
+          email address and the content of the email to do so. We plan to send
+          these emails from our own domain through another provider,{" "}
+          <strong>Resend</strong>. Resend is not in use at the date of this
+          policy and receives no information from Adsmero. We will update this
+          policy before Resend delivers any of these emails.
         </li>
         <li>
           <strong>Our mailbox</strong>, when you email{" "}
@@ -354,6 +375,10 @@ export default function AdsmeroPrivacyPage() {
           tokens are never sent to your browser.
         </li>
         <li>
+          Supabase, which hosts the database, states that it encrypts customer
+          data at rest with AES-256 and in transit.
+        </li>
+        <li>
           Database access rules limit each workspace&rsquo;s data to its own
           members, and your Google Sheets connection and export history to you.
           Only invited users can sign in.
@@ -366,9 +391,11 @@ export default function AdsmeroPrivacyPage() {
           content is written as plain values, never as formulas.
         </li>
         <li>
-          Backups of the Adsmero database that we make ourselves are encrypted and
-          not used for normal processing. They are kept on devices controlled by
-          ZKOKATECH, not with a cloud storage provider.
+          The backups of the Adsmero database that we make ourselves are
+          encrypted with AES-256 and not used for normal processing. We keep
+          them on devices controlled by ZKOKATECH, not with a cloud storage
+          provider. They are separate from any backups that Supabase makes as
+          part of its hosting service (see section 7).
         </li>
       </ul>
       <p>
@@ -381,8 +408,10 @@ export default function AdsmeroPrivacyPage() {
       <p>
         We keep account, workspace and imported reporting data, import history
         and the activity log for as long as the workspace is in use, or until
-        deletion is requested as described below. Other information is kept for
-        shorter periods:
+        deletion is requested as described below. When a business stops using
+        Adsmero, we offer it a copy of its data and delete the workspace, with
+        its imported reports, within 30 days of the agreed end date. Other
+        information is kept for shorter periods:
       </p>
       <ul>
         <li>
@@ -400,13 +429,31 @@ export default function AdsmeroPrivacyPage() {
           Server and sign-in logs are kept by our providers for a limited time
           under their own practices.
         </li>
+      </ul>
+
+      <h3>Backups</h3>
+      <p>Two kinds of database backup can exist, and they are kept separately:</p>
+      <ul>
         <li>
-          Database backups that we make ourselves are kept for no longer than 90
-          days from the day they are made. If we ever need to restore one, we
-          first re-apply every deletion request we have completed, so deleted
-          information is not brought back.
+          <strong>Backups we make ourselves</strong>, for example before an
+          update of Adsmero. We delete them no later than 90 days after the day
+          they are made.
+        </li>
+        <li>
+          <strong>Backups Supabase makes</strong> as part of its hosting
+          service, if they are included in the Supabase plan we use. Supabase
+          stores them and deletes them on its own schedule. Under the periods
+          Supabase publishes, that is after 7 to 30 days, depending on the
+          plan.
         </li>
       </ul>
+      <p>
+        If we ever need to restore a backup of either kind, we re-apply every
+        deletion request we have completed before Adsmero is used again, so
+        deleted information is not brought back.
+      </p>
+
+      <h3>Disconnecting and removing access</h3>
       <ul>
         <li>
           <strong>Disconnecting Google Ads in Adsmero</strong> (workspace owners)
@@ -498,9 +545,10 @@ export default function AdsmeroPrivacyPage() {
           has disconnected it in Adsmero.
         </li>
         <li>
-          Deleted information may remain in our encrypted backups until they
-          reach the 90-day limit above, and in our providers&rsquo; logs under
-          their own practices.
+          Deleted information may remain in backups until they are deleted as
+          described under &ldquo;Backups&rdquo; above (ours after no more than
+          90 days, Supabase&rsquo;s on its own schedule), and in our
+          providers&rsquo; logs under their own practices.
         </li>
       </ul>
 
@@ -510,7 +558,7 @@ export default function AdsmeroPrivacyPage() {
         settings. Depending on where you live, you may have rights to access,
         correct, delete or receive a copy of your personal information, or to
         object to or restrict how it is used, and to complain to your local data
-        protection authority. To make a request, contact{" "}
+        protection authority. To make a request, write to{" "}
         <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>. If
         your account was created by your organization, we may refer your
         request to that organization&rsquo;s workspace owner.
@@ -525,9 +573,9 @@ export default function AdsmeroPrivacyPage() {
       <h2>10. Changes to this policy</h2>
       <p>
         We will update the date at the top of this page when this policy
-        changes. Before we use Google user data in a new way, we will update
-        this policy and tell Adsmero users, and ask for consent where it is
-        required.
+        changes. Before we use Google user data in a new way or for a new
+        purpose, we will update this policy, tell Adsmero users and ask for
+        their consent.
       </p>
 
       <h2>11. Contact</h2>

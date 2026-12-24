@@ -15,7 +15,7 @@ const FEATURES = [
     number: "01",
     title: "Connect Google Ads",
     description:
-      "A workspace owner authorizes Adsmero with a Google account. Adsmero lists the Google Ads accounts that account can access, including client accounts under a manager account.",
+      "A workspace owner authorizes Adsmero with a Google account. Adsmero lists the Google Ads accounts that Google makes available for it, which can include client accounts under a manager account.",
   },
   {
     number: "02",

@@ -73,6 +73,9 @@ export default function AdsmeroTermsPage() {
         </li>
         <li>
           A workspace owner can disconnect a connection in Adsmero at any time.
+          This stops further imports. Reports that were already imported stay in
+          the workspace until they are deleted as described in the{" "}
+          <Link href="/adsmero-privacy">Adsmero Privacy Policy</Link>.
           Whoever authorized a Google account can also remove Adsmero&rsquo;s
           access from that Google Account.
         </li>
@@ -152,8 +155,8 @@ export default function AdsmeroTermsPage() {
 
       <h2>10. Third-party services</h2>
       <p>
-        Adsmero relies on services from Google, Supabase and Cloudflare. We are
-        not responsible for those services. Adsmero is not affiliated with,
+        Adsmero relies on services from other providers, such as Google, Supabase
+        and Cloudflare. We are not responsible for those services. Adsmero is not affiliated with,
         endorsed or sponsored by Google. Google Ads, Google Sheets and Google
         Drive are trademarks of Google LLC.
       </p>
