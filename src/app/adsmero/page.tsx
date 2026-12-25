@@ -15,7 +15,7 @@ const FEATURES = [
     number: "01",
     title: "Connect Google Ads",
     description:
-      "A workspace owner authorizes Adsmero with a Google account. Adsmero lists the Google Ads accounts that account can access, including client accounts under a manager account.",
+      "A workspace owner authorizes Adsmero with a Google account. Adsmero lists the Google Ads accounts that Google makes available for it, which can include client accounts under a manager account.",
   },
   {
     number: "02",
@@ -27,7 +27,7 @@ const FEATURES = [
     number: "03",
     title: "Import campaign metrics",
     description:
-      "Daily impressions, clicks, cost and conversions for each campaign. Importing the same days again replaces them, so nothing is counted twice.",
+      "Daily impressions, clicks, cost and conversions for each campaign. Imports are started by hand, or run daily for accounts where a workspace owner has switched them on and ZKOKATECH has authorized the workspace. Importing the same days again replaces them, so nothing is counted twice.",
   },
   {
     number: "04",
@@ -45,7 +45,7 @@ const FEATURES = [
     number: "06",
     title: "Work as a team",
     description:
-      "Workspaces with owners and members. A workspace's connections, accounts and reports are visible only to its members.",
+      "Workspaces with owners, editors and viewers. A workspace's connections, accounts and reports are visible only to its members.",
   },
 ];
 
@@ -222,10 +222,10 @@ export default function AdsmeroPage() {
               <p className="mt-5 max-w-2xl text-base leading-7 text-black/55">
                 Questions about Adsmero or your data:{" "}
                 <a
-                  href="mailto:contact@zkokatech.com"
+                  href="mailto:contact@adsmero.com"
                   className="font-medium text-[#3157d5] underline underline-offset-4"
                 >
-                  contact@zkokatech.com
+                  contact@adsmero.com
                 </a>
                 .
               </p>

@@ -39,7 +39,7 @@ export default function AdsmeroPrivacyPage() {
         Adsmero is built and operated by ZKOKATECH LLC, a software company based
         in New Mexico, United States. You can reach us about this policy or your
         data at{" "}
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>.
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a>.
       </p>
       <p>
         Adsmero is a private business tool. It is used by ZKOKATECH and the
@@ -54,19 +54,22 @@ export default function AdsmeroPrivacyPage() {
         <li>
           Your password, which is handled by our authentication provider
           (Supabase Auth). Adsmero&rsquo;s own code does not store it. You can
-          also sign in with a one-time link sent to your email address.
+          also sign in with a one-time code or link sent to your email address.
         </li>
         <li>
-          The workspaces you belong to, your role in each (owner or member) and
+          The workspaces you belong to, your role in each (owner, editor or
+          viewer) and
           whether your account is active.
         </li>
       </ul>
 
       <h3>Data we receive from Google Ads</h3>
       <p>
-        Adsmero currently connects to Google Ads only. Support for other
-        advertising platforms, such as Microsoft Advertising, is not enabled;
-        we will update this policy before enabling it. When a workspace owner
+        Google Ads is the only advertising platform Adsmero offers to
+        customers. Microsoft Advertising is not offered: only one
+        Microsoft Advertising account is connected, for internal testing. It
+        belongs to a person at ZKOKATECH, not to a customer, and we
+        will update this policy before offering it. When a workspace owner
         connects Google Ads, Google asks them to grant Adsmero these
         permissions:
       </p>
@@ -90,7 +93,8 @@ export default function AdsmeroPrivacyPage() {
           manager (MCC) relationship;
         </li>
         <li>
-          for accounts that you include in Adsmero: campaign IDs, names and
+          for accounts that a workspace owner includes in Adsmero: campaign IDs,
+          names and
           statuses, and daily impressions, clicks, cost, conversions and all
           conversions per campaign.
         </li>
@@ -105,17 +109,17 @@ export default function AdsmeroPrivacyPage() {
       </p>
       <p>
         Google also issues access and refresh tokens so that Adsmero can import
-        data when someone in the workspace requests it. Imports are currently
-        manual: each one is started by a workspace member. Automatic daily
-        imports are currently disabled; if we make them available, they will
-        run only for accounts where a workspace owner has switched them on. We
+        data. A workspace owner or editor can start an import at any time.
+        Automatic daily imports run only for accounts where a workspace owner
+        has switched them on and ZKOKATECH has authorized the workspace. We
         store these tokens encrypted, as described in section 6.
       </p>
 
       <h3>Google Sheets export (optional)</h3>
       <p>
-        Each user can connect their own Google account to export reports to
-        Google Sheets. This connection is separate from the Google Ads
+        Workspace owners and editors can export reports to Google Sheets with
+        their own Google account. This connection is separate from the Google
+        Ads
         connection, belongs to that user only, and is not used by other members
         of a workspace. When you connect it, Google asks you to grant:
       </p>
@@ -152,12 +156,14 @@ export default function AdsmeroPrivacyPage() {
       <ul>
         <li>
           The history of data imports: which accounts and dates were imported,
-          who requested them, how many rows were imported and any error
+          who requested them or whether they ran automatically, how many rows
+          were imported and any error
           messages.
         </li>
         <li>
           A log of actions in each workspace (for example creating a workspace,
-          adding or removing members, connecting or disconnecting Google Ads,
+          adding or removing members, changing roles, connecting or
+          disconnecting Google Ads,
           including or excluding accounts, requesting imports, switching
           automatic imports on or off, and exporting reports to Google Sheets),
           with who did it and when. An export entry also records its date range
@@ -200,14 +206,17 @@ export default function AdsmeroPrivacyPage() {
       <ul>
         <li>to sign you in and keep each workspace private to its members;</li>
         <li>
-          to import, store and show the advertising reports your workspace asks
-          for, and to let you export them as CSV files;
+          to import, store and show the advertising reports of your workspace,
+          including automatic daily imports where they are switched on, and to
+          let you export them as CSV files;
         </li>
         <li>
           to create a Google Sheets spreadsheet in your Google Drive when you ask
           for one;
         </li>
-        <li>to send sign-in emails you request;</li>
+        <li>
+          to send sign-in and invitation emails, as described in section 5;
+        </li>
         <li>
           to keep Adsmero secure, prevent misuse, and investigate errors.
         </li>
@@ -247,13 +256,22 @@ export default function AdsmeroPrivacyPage() {
           features you use;
         </li>
         <li>
-          we do not sell it, and we do not use or transfer it for advertising,
-          for credit or lending decisions, or to data brokers;
+          we do not sell it. We do not use or transfer it for advertising
+          (including retargeting and personalized or interest-based ads) or for
+          credit or lending decisions, and we do not transfer it to advertising
+          platforms, data brokers or information resellers;
         </li>
         <li>
           we do not use Google user data, including data from Google Workspace
-          APIs, to develop, train or improve any artificial intelligence or
-          machine-learning model;
+          APIs, to develop, improve or train any artificial-intelligence or
+          machine-learning model, including generalized or non-personalized
+          models;
+        </li>
+        <li>
+          we do not send customers&rsquo; Google user data to external
+          artificial-intelligence services. This includes screenshots, logs and
+          any other customer information shared with us or handled while we
+          develop, test or support Adsmero;
         </li>
         <li>
           with Google Drive access, Adsmero only creates spreadsheets and writes
@@ -262,20 +280,31 @@ export default function AdsmeroPrivacyPage() {
         </li>
         <li>
           Google Ads reporting data is shown only to the members of the
-          workspace it belongs to, as part of Adsmero&rsquo;s reports. Members
-          are people a workspace owner has invited; this can include ZKOKATECH
-          staff when a business has invited them to its workspace to work on
-          its advertising, and they then see what any member sees;
+          workspace it belongs to, as part of Adsmero&rsquo;s reports. ZKOKATECH
+          adds members at the request of the business the
+          workspace belongs to; this can include ZKOKATECH staff when that
+          business has asked for them to work on its advertising, and they then
+          see what any member with their role sees;
         </li>
         <li>
           apart from that, people at ZKOKATECH do not read Google user data
-          unless you have asked us to (for example to help with a problem), it
-          is needed for security (such as investigating abuse), or the law
-          requires it.
+          unless you have agreed that we may look at specific data (for example
+          to help with a problem), it is needed for security (such as
+          investigating abuse), or the law requires it.
         </li>
       </ul>
+      <p>
+        These rules apply to everyone who works on Adsmero for ZKOKATECH,
+        including employees and contractors.
+      </p>
 
       <h2>5. How information is shared</h2>
+      <p>
+        We share Google user data only in the ways listed here, and only as far
+        as the Limited Use requirements in section 4 allow: to provide the
+        Adsmero features you use, for security, to comply with the law, or in a
+        business transfer to which you have explicitly consented.
+      </p>
       <ul>
         <li>
           <strong>Within your workspace.</strong> Members of a workspace can see
@@ -286,12 +315,32 @@ export default function AdsmeroPrivacyPage() {
         </li>
         <li>
           <strong>Service providers</strong> that run Adsmero for us, under their
-          own terms: <strong>Supabase</strong> (database, sign-in and sign-in
-          emails; Adsmero&rsquo;s database is hosted in the European Union, AWS
-          region eu-west-1, Ireland) and <strong>Cloudflare</strong> (hosting,
-          network delivery and Cloudflare Access sign-in protection).
+          own terms: <strong>Supabase</strong> (database and sign-in;
+          Adsmero&rsquo;s database is hosted in the European Union, AWS region
+          eu-west-1, Ireland) and{" "}
+          <strong>Cloudflare</strong> (hosting, network delivery and Cloudflare
+          Access sign-in protection, including its one-time code emails).
           Cloudflare handles requests in its global network, so information may
           be processed in the United States and other countries.
+        </li>
+        <li>
+          <strong>Emails sent by Adsmero.</strong> Today, Supabase sends our
+          sign-in and invitation emails and processes the recipient&rsquo;s
+          email address and the content of the email to do so. We plan to send
+          these emails from our own domain through another provider,{" "}
+          <strong>Resend</strong>. Resend is not in use at the date of this
+          policy and receives no information from Adsmero. We will update this
+          policy before Resend delivers any of these emails.
+        </li>
+        <li>
+          <strong>Our mailboxes.</strong> When you email{" "}
+          <a href="mailto:contact@adsmero.com">contact@adsmero.com</a>,{" "}
+          <strong>Zoho</strong> (Zoho Mail) receives and stores your message,
+          including your email address and any attachments, and our replies.
+          When you email our company address{" "}
+          <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>,
+          Cloudflare forwards the message to a Gmail mailbox provided by
+          Google.
         </li>
         <li>
           <strong>Google</strong>, as the source of Google Ads data, for
@@ -299,9 +348,9 @@ export default function AdsmeroPrivacyPage() {
           when you export.
         </li>
         <li>
-          <strong>Your Google Drive, when you export.</strong> Any member of a
-          workspace can export reports they can see in Adsmero to their own
-          Google Drive. An export sends that report to Google, which stores it
+          <strong>Your Google Drive, when you export.</strong> Owners and
+          editors of a workspace can export its reports to their own Google
+          Drive. An export sends that report to Google, which stores it
           as a spreadsheet under the exporting person&rsquo;s Google account.
           Who can then see that spreadsheet depends on its sharing settings in
           Google Drive, which that person controls; Adsmero does not share it.
@@ -331,6 +380,10 @@ export default function AdsmeroPrivacyPage() {
           tokens are never sent to your browser.
         </li>
         <li>
+          Supabase, which hosts the database, states that it encrypts customer
+          data at rest with AES-256 and in transit.
+        </li>
+        <li>
           Database access rules limit each workspace&rsquo;s data to its own
           members, and your Google Sheets connection and export history to you.
           Only invited users can sign in.
@@ -343,8 +396,11 @@ export default function AdsmeroPrivacyPage() {
           content is written as plain values, never as formulas.
         </li>
         <li>
-          Backups of the Adsmero database that we make ourselves are encrypted,
-          kept on access-restricted storage and not used for normal processing.
+          The backups of the Adsmero database that we make ourselves are
+          encrypted with AES-256 and not used for normal processing. We keep
+          them on devices controlled by ZKOKATECH, not with a cloud storage
+          provider. They are separate from any backups that Supabase makes as
+          part of its hosting service (see section 7).
         </li>
       </ul>
       <p>
@@ -357,8 +413,10 @@ export default function AdsmeroPrivacyPage() {
       <p>
         We keep account, workspace and imported reporting data, import history
         and the activity log for as long as the workspace is in use, or until
-        deletion is requested as described below. Other information is kept for
-        shorter periods:
+        deletion is requested as described below. When a business stops using
+        Adsmero, we offer it a copy of its data and delete the workspace, with
+        its imported reports, within 30 days of the agreed end date. Other
+        information is kept for shorter periods:
       </p>
       <ul>
         <li>
@@ -376,13 +434,59 @@ export default function AdsmeroPrivacyPage() {
           Server and sign-in logs are kept by our providers for a limited time
           under their own practices.
         </li>
+      </ul>
+
+      <h3>Messages you send us</h3>
+      <p>
+        We keep messages to our mailboxes, with our replies, for up to 24 months
+        after the last message of the conversation, so that we can answer
+        follow-up questions and show how a request was handled. Then we delete
+        them. Attachments and details from your advertising accounts are deleted
+        earlier, once your question is answered. There are three exceptions:
+      </p>
+      <ul>
         <li>
-          Database backups that we make ourselves are kept for no longer than 90
-          days from the day they are made. If we ever need to restore one, we
-          first re-apply every deletion request we have completed, so deleted
-          information is not brought back.
+          We keep a message longer if the law requires it, for example for
+          contracts and invoices, or if we need it to establish, exercise or
+          defend legal claims.
+        </li>
+        <li>
+          We keep a short record of a deletion request for three years after it
+          is completed, to show that we carried it out.
+        </li>
+        <li>
+          After we delete a message, our mail providers may hold a copy for a
+          limited time under their own practices.
         </li>
       </ul>
+      <p>
+        You can ask us to delete your messages earlier. We do so unless one of
+        these reasons applies.
+      </p>
+
+      <h3>Backups</h3>
+      <p>Two kinds of database backup can exist, and they are kept separately:</p>
+      <ul>
+        <li>
+          <strong>Backups we make ourselves</strong>, for example before an
+          update of Adsmero. We delete them no later than 90 days after the day
+          they are made.
+        </li>
+        <li>
+          <strong>Backups Supabase makes</strong> as part of its hosting
+          service, if they are included in the Supabase plan we use. Supabase
+          stores them and deletes them on its own schedule. Under the periods
+          Supabase publishes, that is after 7 to 30 days, depending on the
+          plan.
+        </li>
+      </ul>
+      <p>
+        If we ever need to restore a backup of either kind, we re-apply every
+        deletion request we have completed before Adsmero is used again, so
+        deleted information is not brought back.
+      </p>
+
+      <h3>Disconnecting and removing access</h3>
       <ul>
         <li>
           <strong>Disconnecting Google Ads in Adsmero</strong> (workspace owners)
@@ -411,7 +515,8 @@ export default function AdsmeroPrivacyPage() {
           <strong>Spreadsheets you exported</strong> are stored in your Google
           Drive and stay there until you delete them in Google Drive. If an export
           is interrupted, an empty spreadsheet whose name ends in
-          &ldquo;(exporting&hellip;)&rdquo; may remain in your Drive; Adsmero tells
+          &ldquo;(exporting&hellip;)&rdquo; may remain in your Drive; Adsmero
+          tells
           you when this may have happened, and you can delete it. Adsmero keeps
           your Google Sheets connection until you disconnect it, and its record
           of each export while your Adsmero account and that workspace exist.
@@ -431,8 +536,8 @@ export default function AdsmeroPrivacyPage() {
           Sheets access for that Google account together.
         </li>
         <li>
-          <strong>Workspace owners can remove members</strong>, which ends their
-          access to that workspace.
+          <strong>Workspace owners can remove editors and viewers</strong>, which
+          ends their access to that workspace. To remove an owner, contact us.
         </li>
       </ul>
 
@@ -441,7 +546,7 @@ export default function AdsmeroPrivacyPage() {
         Adsmero does not yet offer self-service deletion of user accounts,
         workspaces or imported data. To request deletion (including your Google
         Sheets connection and export history), email{" "}
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a> and
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a> and
         tell us what you want deleted.
       </p>
       <ul>
@@ -473,9 +578,10 @@ export default function AdsmeroPrivacyPage() {
           has disconnected it in Adsmero.
         </li>
         <li>
-          Deleted information may remain in our encrypted backups until they
-          reach the 90-day limit above, and in our providers&rsquo; logs under
-          their own practices.
+          Deleted information may remain in backups until they are deleted as
+          described under &ldquo;Backups&rdquo; above (ours after no more than
+          90 days, Supabase&rsquo;s on its own schedule), and in our
+          providers&rsquo; logs under their own practices.
         </li>
       </ul>
 
@@ -485,8 +591,8 @@ export default function AdsmeroPrivacyPage() {
         settings. Depending on where you live, you may have rights to access,
         correct, delete or receive a copy of your personal information, or to
         object to or restrict how it is used, and to complain to your local data
-        protection authority. To make a request, contact{" "}
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>. If
+        protection authority. To make a request, write to{" "}
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a>. If
         your account was created by your organization, we may refer your
         request to that organization&rsquo;s workspace owner.
       </p>
@@ -500,16 +606,16 @@ export default function AdsmeroPrivacyPage() {
       <h2>10. Changes to this policy</h2>
       <p>
         We will update the date at the top of this page when this policy
-        changes. Before we use Google user data in a new way, we will update
-        this policy and tell Adsmero users, and ask for consent where it is
-        required.
+        changes. Before we use Google user data in a new way or for a new
+        purpose, we will update this policy, tell Adsmero users and ask for
+        their consent.
       </p>
 
       <h2>11. Contact</h2>
       <p>
         ZKOKATECH LLC, New Mexico, United States
         <br />
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a>
       </p>
     </LegalDocument>
   );

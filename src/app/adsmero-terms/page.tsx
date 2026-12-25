@@ -37,19 +37,23 @@ export default function AdsmeroTermsPage() {
         Adsmero is a private service. User accounts are created by invitation
         and there is no public sign-up. Keep your sign-in details confidential;
         you are responsible for activity under your account. Tell us at{" "}
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a> if you
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a> if you
         think someone else has used it.
       </p>
 
       <h2>2. Workspaces and roles</h2>
       <p>
-        Data in Adsmero belongs to a workspace. Workspace owners manage members
-        and advertising connections. Every member of a workspace can choose
-        which accounts are included, request imports, and see its accounts,
-        reports and activity. Imports are currently started manually;
-        automatic daily imports are currently disabled. If they are made
-        available, they will run only for accounts where a workspace owner
-        switches them on.
+        Data in Adsmero belongs to a workspace. ZKOKATECH creates workspaces and
+        adds members at the request of the organization the workspace belongs
+        to. Workspace owners manage
+        advertising connections, choose which accounts are included, and can
+        remove editors and viewers or switch them between those two roles.
+        Owners and editors can start imports and export reports. Every member
+        can see the workspace&rsquo;s accounts, reports and activity.
+      </p>
+      <p>
+        Automatic daily imports run only for accounts where a workspace owner
+        has switched them on and ZKOKATECH has authorized the workspace.
       </p>
 
       <h2>3. Connecting advertising accounts</h2>
@@ -69,6 +73,9 @@ export default function AdsmeroTermsPage() {
         </li>
         <li>
           A workspace owner can disconnect a connection in Adsmero at any time.
+          This stops further imports. Reports that were already imported stay in
+          the workspace until they are deleted as described in the{" "}
+          <Link href="/adsmero-privacy">Adsmero Privacy Policy</Link>.
           Whoever authorized a Google account can also remove Adsmero&rsquo;s
           access from that Google Account.
         </li>
@@ -77,9 +84,9 @@ export default function AdsmeroTermsPage() {
       <h2>4. Exporting to Google Sheets</h2>
       <ul>
         <li>
-          You can connect your own Google account to export reports to Google
-          Sheets. Only export reports that you are allowed to store in that
-          Google account.
+          Workspace owners and editors can connect their own Google account to
+          export reports to Google Sheets. Only export reports that you are
+          allowed to store in that Google account.
         </li>
         <li>
           Each export creates a new spreadsheet in your Google Drive. You
@@ -148,8 +155,8 @@ export default function AdsmeroTermsPage() {
 
       <h2>10. Third-party services</h2>
       <p>
-        Adsmero relies on services from Google, Supabase and Cloudflare. We are
-        not responsible for those services. Adsmero is not affiliated with,
+        Adsmero relies on services from other providers, such as Google, Supabase
+        and Cloudflare. We are not responsible for those services. Adsmero is not affiliated with,
         endorsed or sponsored by Google. Google Ads, Google Sheets and Google
         Drive are trademarks of Google LLC.
       </p>
@@ -175,7 +182,7 @@ export default function AdsmeroTermsPage() {
       <p>
         ZKOKATECH LLC, New Mexico, United States
         <br />
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a>
       </p>
     </LegalDocument>
   );
