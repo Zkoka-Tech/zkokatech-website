@@ -39,7 +39,7 @@ export default function AdsmeroPrivacyPage() {
         Adsmero is built and operated by ZKOKATECH LLC, a software company based
         in New Mexico, United States. You can reach us about this policy or your
         data at{" "}
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>.
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a>.
       </p>
       <p>
         Adsmero is a private business tool. It is used by ZKOKATECH and the
@@ -332,8 +332,12 @@ export default function AdsmeroPrivacyPage() {
           policy before Resend delivers any of these emails.
         </li>
         <li>
-          <strong>Our mailbox</strong>, when you email{" "}
-          <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>:
+          <strong>Our mailboxes.</strong> When you email{" "}
+          <a href="mailto:contact@adsmero.com">contact@adsmero.com</a>,{" "}
+          <strong>Zoho</strong> (Zoho Mail) receives and stores your message,
+          including your email address and any attachments, and our replies.
+          When you email our company address{" "}
+          <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>,
           Cloudflare forwards the message to a Gmail mailbox provided by
           Google.
         </li>
@@ -513,7 +517,7 @@ export default function AdsmeroPrivacyPage() {
         Adsmero does not yet offer self-service deletion of user accounts,
         workspaces or imported data. To request deletion (including your Google
         Sheets connection and export history), email{" "}
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a> and
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a> and
         tell us what you want deleted.
       </p>
       <ul>
@@ -559,7 +563,7 @@ export default function AdsmeroPrivacyPage() {
         correct, delete or receive a copy of your personal information, or to
         object to or restrict how it is used, and to complain to your local data
         protection authority. To make a request, write to{" "}
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>. If
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a>. If
         your account was created by your organization, we may refer your
         request to that organization&rsquo;s workspace owner.
       </p>
@@ -582,7 +586,7 @@ export default function AdsmeroPrivacyPage() {
       <p>
         ZKOKATECH LLC, New Mexico, United States
         <br />
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a>
       </p>
     </LegalDocument>
   );

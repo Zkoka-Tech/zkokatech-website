@@ -222,10 +222,10 @@ export default function AdsmeroPage() {
               <p className="mt-5 max-w-2xl text-base leading-7 text-black/55">
                 Questions about Adsmero or your data:{" "}
                 <a
-                  href="mailto:contact@zkokatech.com"
+                  href="mailto:contact@adsmero.com"
                   className="font-medium text-[#3157d5] underline underline-offset-4"
                 >
-                  contact@zkokatech.com
+                  contact@adsmero.com
                 </a>
                 .
               </p>

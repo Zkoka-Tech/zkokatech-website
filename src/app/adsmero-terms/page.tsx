@@ -37,7 +37,7 @@ export default function AdsmeroTermsPage() {
         Adsmero is a private service. User accounts are created by invitation
         and there is no public sign-up. Keep your sign-in details confidential;
         you are responsible for activity under your account. Tell us at{" "}
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a> if you
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a> if you
         think someone else has used it.
       </p>
 
@@ -182,7 +182,7 @@ export default function AdsmeroTermsPage() {
       <p>
         ZKOKATECH LLC, New Mexico, United States
         <br />
-        <a href="mailto:contact@zkokatech.com">contact@zkokatech.com</a>
+        <a href="mailto:contact@adsmero.com">contact@adsmero.com</a>
       </p>
     </LegalDocument>
   );
