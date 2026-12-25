@@ -66,8 +66,9 @@ export default function AdsmeroPrivacyPage() {
       <h3>Data we receive from Google Ads</h3>
       <p>
         Google Ads is the only advertising platform Adsmero offers to
-        customers. Microsoft Advertising is not offered: ZKOKATECH has connected
-        only its own Microsoft Advertising account, for internal testing, and we
+        customers. Microsoft Advertising is not offered: only one
+        Microsoft Advertising account is connected, for internal testing. It
+        belongs to a person at ZKOKATECH, not to a customer, and we
         will update this policy before offering it. When a workspace owner
         connects Google Ads, Google asks them to grant Adsmero these
         permissions:
@@ -434,6 +435,34 @@ export default function AdsmeroPrivacyPage() {
           under their own practices.
         </li>
       </ul>
+
+      <h3>Messages you send us</h3>
+      <p>
+        We keep messages to our mailboxes, with our replies, for up to 24 months
+        after the last message of the conversation, so that we can answer
+        follow-up questions and show how a request was handled. Then we delete
+        them. Attachments and details from your advertising accounts are deleted
+        earlier, once your question is answered. There are three exceptions:
+      </p>
+      <ul>
+        <li>
+          We keep a message longer if the law requires it, for example for
+          contracts and invoices, or if we need it to establish, exercise or
+          defend legal claims.
+        </li>
+        <li>
+          We keep a short record of a deletion request for three years after it
+          is completed, to show that we carried it out.
+        </li>
+        <li>
+          After we delete a message, our mail providers may hold a copy for a
+          limited time under their own practices.
+        </li>
+      </ul>
+      <p>
+        You can ask us to delete your messages earlier. We do so unless one of
+        these reasons applies.
+      </p>
 
       <h3>Backups</h3>
       <p>Two kinds of database backup can exist, and they are kept separately:</p>
